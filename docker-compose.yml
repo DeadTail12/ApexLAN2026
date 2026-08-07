@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    image: apex-lan-site
+    container_name: apex-lan-site
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3000
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      # Данные турнира живут на хосте и переживают пересборку контейнера.
+      - ./data:/app/data

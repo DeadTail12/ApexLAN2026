@@ -1,0 +1,16 @@
+{
+  "name": "apex-lan-results",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Apex LAN match results and overall standings",
+  "scripts": {
+    "backfill:player-stats": "node scripts/backfill-player-stats.js",
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

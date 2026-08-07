@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05031d" />
+    <meta
+      name="description"
+      content="Результаты матчей и общий зачёт турнира APEX LAN"
+    />
+    <title>Результаты — APEX LAN</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="scoreboard-page">
+    <div class="scoreboard-background" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+
+    <header class="public-header">
+      <div class="event-label"><i>›</i> ФИНАЛ 08 АВГУСТА</div>
+      <a class="public-brand" href="/" aria-label="APEX LAN — результаты">
+        <span class="public-brand__mark">A</span>
+        <span><small id="tournament-label">APEX LAN 2026</small>RESULTS</span>
+      </a>
+      <div class="public-actions">
+        <div class="connection-status" id="connection-status" role="status">
+          <span></span> Данные актуальны
+        </div>
+        <a class="stats-button" id="player-stats-link" href="#stats">
+          <svg id="player-stats-link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7h4v7M10 20V4h4v16M15 20v-11h4v11M3 20h18" /></svg>
+          <span id="player-stats-link-label">Статистика</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="public-main" aria-live="polite">
+      <section class="results-hero">
+        <div class="results-lockup">
+          <div class="results-kicker"><span>LAN</span><b>FINAL</b></div>
+          <h1>результаты</h1>
+        </div>
+        <p><strong id="active-view-label">Общий зачёт</strong><span id="active-view-meta">Все сыгранные игры</span></p>
+      </section>
+
+      <nav class="view-switcher" aria-label="Переключение таблиц">
+        <button class="icon-button" id="previous-view" title="Предыдущая таблица" aria-label="Предыдущая таблица">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+        </button>
+        <div class="view-tabs" id="view-tabs" aria-label="Таблицы результатов"></div>
+        <button class="icon-button" id="next-view" title="Следующая таблица" aria-label="Следующая таблица">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+        </button>
+        <span class="control-divider" aria-hidden="true"></span>
+        <button class="icon-button" id="fullscreen-button" title="На весь экран" aria-label="На весь экран">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5" /></svg>
+        </button>
+      </nav>
+
+      <section class="results-board" aria-label="Таблица результатов">
+        <div class="results-columns" id="results-columns"></div>
+        <div class="stage-message is-visible" id="stage-message">
+          <span class="stage-message__eyebrow">APEX LAN</span>
+          <strong>Загружаем результаты</strong>
+        </div>
+      </section>
+    </main>
+
+    <footer class="public-footer">
+      <span>APEX LAN 2026</span><i>×</i><span>REDRAGON</span>
+    </footer>
+
+    <div class="visually-hidden" id="accessible-results"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

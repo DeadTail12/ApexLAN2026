@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05031d" />
+    <meta name="robots" content="noindex" />
+    <title>Админка — APEX LAN</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="admin-page">
+    <div class="admin-backdrop" aria-hidden="true"></div>
+    <header class="admin-header">
+      <a class="admin-brand" href="/">
+        <span class="admin-brand__mark">A</span>
+        <span><small>APEX LAN 2026</small>RESULTS CONTROL</span>
+      </a>
+      <div class="admin-header-actions">
+        <span class="admin-identity" id="admin-identity"></span>
+        <a class="ghost-button" href="/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
+          На экран результатов
+        </a>
+        <button class="logout-button" id="logout-button" type="button">
+          Выйти
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3m11-8h5a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-hero">
+        <div>
+          <p class="eyebrow">ПАНЕЛЬ ОРГАНИЗАТОРА</p>
+          <h1>Управление играми</h1>
+          <p>Загрузите телеметрию матча — таблицы у всех зрителей обновятся автоматически.</p>
+        </div>
+        <div class="live-badge"><span></span> LIVE UPDATE</div>
+      </section>
+
+      <div class="admin-grid">
+        <section class="admin-card upload-card">
+          <div class="card-heading">
+            <span class="card-number">01</span>
+            <div><h2>Загрузить игру</h2><p>Экспорт Apex Legends Live API в формате JSON</p></div>
+          </div>
+
+          <form id="upload-form">
+            <label class="drop-zone" id="drop-zone" for="match-file">
+              <input id="match-file" type="file" accept="application/json,.json" />
+              <span class="drop-zone__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 15v4h14v-4" /></svg>
+              </span>
+              <strong id="drop-title">Перетащите JSON сюда</strong>
+              <span id="drop-hint">или нажмите, чтобы выбрать файл · до 50 МБ</span>
+            </label>
+            <button class="primary-button" id="upload-button" type="submit" disabled>
+              <span>Импортировать и посчитать</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </form>
+          <div class="form-message" id="upload-message" role="status"></div>
+        </section>
+
+        <aside class="admin-card rules-card">
+          <div class="card-heading">
+            <span class="card-number">02</span>
+            <div><h2>Система очков</h2><p>Изменения пересчитают все загруженные игры</p></div>
+          </div>
+          <form class="scoring-form" id="scoring-form">
+            <label class="kill-rule-editor" for="kill-points">
+              <span>За каждый килл</span>
+              <span><input id="kill-points" type="number" min="0" max="999" step="1" inputmode="numeric" required /><b>очков</b></span>
+            </label>
+            <div class="placement-editor-heading"><span>Очки за место</span><small>1–20</small></div>
+            <div class="placement-editor" id="placement-editor"></div>
+            <p class="formula">ИТОГ = МЕСТО + КИЛЛЫ × <b id="formula-kill-points">1</b></p>
+            <button class="primary-button scoring-save-button" id="scoring-save-button" type="submit">
+              <span>Сохранить и пересчитать</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </form>
+          <div class="form-message" id="scoring-message" role="status"></div>
+        </aside>
+      </div>
+
+      <section class="admin-card matches-card">
+        <div class="matches-heading">
+          <div class="card-heading">
+            <span class="card-number">03</span>
+            <div><h2>Загруженные игры</h2><p id="matches-summary">Получаем данные…</p></div>
+          </div>
+          <form class="name-form" id="name-form">
+            <label for="tournament-name">Название турнира</label>
+            <div><input id="tournament-name" maxlength="80" /><button type="submit">Сохранить</button></div>
+          </form>
+        </div>
+        <div class="matches-list" id="matches-list"></div>
+      </section>
+
+      <p class="admin-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14v5m0 3h.01" /></svg>
+        Доступ защищён серверной сессией. Завершайте сеанс кнопкой «Выйти» на общих компьютерах.
+      </p>
+    </main>
+
+    <dialog class="confirm-dialog" id="confirm-dialog">
+      <form method="dialog">
+        <span class="dialog-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2m3 0-1 15H6L5 6m5 4v7m4-7v7" /></svg>
+        </span>
+        <h2>Удалить игру?</h2>
+        <p id="confirm-copy">Она исчезнет из общего зачёта у всех зрителей.</p>
+        <div><button class="ghost-button" value="cancel">Отмена</button><button class="danger-button" id="confirm-delete" value="confirm">Удалить</button></div>
+      </form>
+    </dialog>
+
+    <script type="module" src="/admin.js"></script>
+  </body>
+</html>
