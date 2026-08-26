@@ -1,0 +1,110 @@
+// Prisma schema for the Apex Legends LAN tournament scoring system.
+// See README.md for the custom ring-based scoring rules this schema supports.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Tournament {
+  id        String   @id @default(cuid())
+  name      String
+  createdAt DateTime @default(now())
+
+  matches Match[]
+  teams   Team[]
+
+  @@map("tournaments")
+}
+
+model Match {
+  id              String   @id @default(cuid())
+  overstatMatchId String   @unique
+  tournamentId    String
+  playedAt        DateTime
+
+  tournament Tournament    @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+  killEvents KillEvent[]
+  results    MatchResult[]
+
+  @@index([tournamentId])
+  @@map("matches")
+}
+
+model Team {
+  id             String  @id @default(cuid())
+  tournamentId   String
+  name           String
+  overstatTeamId String?
+
+  tournament   Tournament    @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+  players      Player[]
+  killEvents   KillEvent[]
+  matchResults MatchResult[]
+
+  @@unique([tournamentId, overstatTeamId])
+  @@index([tournamentId])
+  @@map("teams")
+}
+
+model Player {
+  id       String @id @default(cuid())
+  uid      String
+  nickname String
+  teamId   String
+
+  team Team @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  @@unique([teamId, uid])
+  @@index([teamId])
+  @@map("players")
+}
+
+/// One row per elimination in a match, with the Ring the kill happened in
+/// resolved from Live Data (see RingResolver) and the points it awarded.
+model KillEvent {
+  id            String   @id @default(cuid())
+  matchId       String
+  teamId        String
+  killerUid     String
+  killerName    String
+  victimUid     String
+  victimName    String
+  timestamp     Int
+  ring          Int
+  pointsAwarded Int
+
+  match Match @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  team  Team  @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  @@index([matchId])
+  @@index([teamId])
+  @@map("kill_events")
+}
+
+/// Aggregated per-team result for a single match, used to build both the
+/// match detail view and the overall tournament standings.
+model MatchResult {
+  id               String @id @default(cuid())
+  matchId          String
+  teamId           String
+  placement        Int
+  placementPoints  Int
+  killsRing12      Int
+  killsRing34      Int
+  killsRing56      Int
+  killPoints       Int
+  totalPoints      Int
+
+  match Match @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  team  Team  @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  @@unique([matchId, teamId])
+  @@index([matchId])
+  @@index([teamId])
+  @@map("match_results")
+}
