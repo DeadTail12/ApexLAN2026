@@ -29,16 +29,23 @@ const playerColumns = [
 function currentViews() {
   return [
     { id: "overall", label: "Общий зачёт", rows: state.overall },
-    {
-      id: "stats",
-      label: "Статистика игроков",
-      rows: state.playerStats ?? [],
-      playerStats: true,
-    },
     ...state.matches.map((match) => ({
       id: match.id,
       label: `Игра ${match.number}`,
       rows: match.rows,
+      match,
+    })),
+    {
+      id: "stats",
+      label: "Общий зачёт",
+      rows: state.playerStats ?? [],
+      playerStats: true,
+    },
+    ...state.matches.map((match) => ({
+      id: `stats-${match.id}`,
+      label: `Игра ${match.number}`,
+      rows: match.playerStats ?? [],
+      playerStats: true,
       match,
     })),
   ];
@@ -54,9 +61,11 @@ function selectView(id, replace = false) {
   render();
 }
 
-function renderTabs(views) {
+function renderTabs(views, statsMode) {
   tabs.replaceChildren();
-  for (const view of views.filter((item) => !item.playerStats)) {
+  for (const view of views.filter(
+    (item) => Boolean(item.playerStats) === statsMode,
+  )) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "view-tab";
@@ -142,13 +151,19 @@ function selectPlayerSort(key) {
   render();
 }
 
-function renderPlayerStats(rows) {
-  const sortedRows = sortedPlayerStats(rows);
+function renderPlayerStats(view) {
+  const sortedRows = sortedPlayerStats(view.rows);
   const section = document.createElement("section");
   section.className = "player-stats";
 
   if (sortedRows.length === 0) {
-    section.innerHTML = `
+    section.innerHTML = view.match
+      ? `
+      <div class="player-stats__empty">
+        <strong>Для этой игры статистика недоступна</strong>
+        <span>Матч был импортирован без статистики игроков.</span>
+      </div>`
+      : `
       <div class="player-stats__empty">
         <strong>Статистика игроков пока недоступна</strong>
         <span>Загрузите JSON матча через админку.</span>
@@ -231,32 +246,36 @@ function render() {
   const views = currentViews();
   if (!views.some((view) => view.id === activeView)) activeView = "overall";
   const active = views.find((view) => view.id === activeView);
+  const statsMode = Boolean(active.playerStats);
+  const heroLabel = statsMode ? `Статистика · ${active.label}` : active.label;
 
-  renderTabs(views);
-  if (active.playerStats) renderPlayerStats(active.rows);
+  renderTabs(views, statsMode);
+  if (statsMode) renderPlayerStats(active);
   else renderRows(active.rows);
   renderAccessibleTable(active);
   tournamentLabel.textContent = state.tournamentName;
-  activeViewLabel.textContent = active.label;
-  activeViewMeta.textContent = active.playerStats
-    ? `${active.rows.length} игроков · ${state.matches.length} ${state.matches.length === 1 ? "игра" : "игр"}`
+  activeViewLabel.textContent = heroLabel;
+  activeViewMeta.textContent = statsMode
+    ? active.match
+      ? `${formatMatchDate(active.match.playedAt)} · ${active.rows.length} игроков`
+      : `${state.matches.length} ${state.matches.length === 1 ? "игра" : "игр"} · ${active.rows.length} игроков`
     : active.match
       ? `${formatMatchDate(active.match.playedAt)} · ${active.rows.length} команд`
       : `${state.matches.length} ${state.matches.length === 1 ? "игра" : "игр"} · ${active.rows.length} команд`;
-  playerStatsLink.classList.toggle("is-active", active.playerStats);
+  playerStatsLink.classList.toggle("is-active", statsMode);
   playerStatsLink.setAttribute(
     "href",
-    active.playerStats ? `${location.pathname}${location.search}` : "#stats",
+    statsMode ? `${location.pathname}${location.search}` : "#stats",
   );
   playerStatsLink.setAttribute(
     "aria-label",
-    active.playerStats ? "Вернуться к таблице" : "Открыть статистику игроков",
+    statsMode ? "Вернуться к таблице" : "Открыть статистику игроков",
   );
-  playerStatsLinkLabel.textContent = active.playerStats ? "Таблица" : "Статистика";
-  playerStatsLinkIcon.innerHTML = active.playerStats
+  playerStatsLinkLabel.textContent = statsMode ? "Таблица" : "Статистика";
+  playerStatsLinkIcon.innerHTML = statsMode
     ? '<path d="M4 5h16v14H4zM4 10h16M9 5v14" />'
     : '<path d="M5 20v-7h4v7M10 20V4h4v16M15 20v-11h4v11M3 20h18" />';
-  document.title = `${active.label} — ${state.tournamentName}`;
+  document.title = `${heroLabel} — ${state.tournamentName}`;
 
   if (state.matches.length === 0) {
     message.innerHTML = '<span class="stage-message__eyebrow">РЕЗУЛЬТАТЫ</span><strong>Игры ещё не загружены</strong><a href="/admin">Перейти в админку</a>';
@@ -265,20 +284,18 @@ function render() {
     message.classList.remove("is-visible");
   }
 
-  const scoreViews = views.filter((view) => !view.playerStats);
-  const activeIndex = scoreViews.findIndex((view) => view.id === activeView);
-  previousButton.disabled = scoreViews.length < 2;
-  nextButton.disabled = scoreViews.length < 2;
-  previousButton.onclick = () => {
-    if (active.playerStats) return selectView("overall");
+  const groupViews = views.filter(
+    (view) => Boolean(view.playerStats) === statsMode,
+  );
+  const activeIndex = groupViews.findIndex((view) => view.id === activeView);
+  previousButton.disabled = groupViews.length < 2;
+  nextButton.disabled = groupViews.length < 2;
+  previousButton.onclick = () =>
     selectView(
-      scoreViews[(activeIndex - 1 + scoreViews.length) % scoreViews.length].id,
+      groupViews[(activeIndex - 1 + groupViews.length) % groupViews.length].id,
     );
-  };
-  nextButton.onclick = () => {
-    if (active.playerStats) return selectView("overall");
-    selectView(scoreViews[(activeIndex + 1) % scoreViews.length].id);
-  };
+  nextButton.onclick = () =>
+    selectView(groupViews[(activeIndex + 1) % groupViews.length].id);
 }
 
 async function loadState({ quiet = false } = {}) {
@@ -322,7 +339,12 @@ window.addEventListener("hashchange", () => {
 playerStatsLink.addEventListener("click", (event) => {
   if (!state) return;
   event.preventDefault();
-  selectView(activeView === "stats" ? "overall" : "stats");
+  const active = currentViews().find((view) => view.id === activeView);
+  if (active?.playerStats) {
+    selectView(active.match ? active.match.id : "overall");
+  } else {
+    selectView(active?.match ? `stats-${active.match.id}` : "stats");
+  }
 });
 fullscreenButton.addEventListener("click", async () => {
   if (document.fullscreenElement) await document.exitFullscreen();

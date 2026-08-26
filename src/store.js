@@ -181,6 +181,19 @@ function buildOverallPlayerStats(matches) {
     .map(({ uid: _uid, ...publicRow }) => publicRow);
 }
 
+function buildMatchPlayerStats(match) {
+  if (!Array.isArray(match.playerStats)) return [];
+  return [...match.playerStats]
+    .filter((row) => row && typeof row.uid === "string")
+    .sort(
+      (a, b) =>
+        b.damage - a.damage ||
+        b.kills - a.kills ||
+        a.playerName.localeCompare(b.playerName, "ru"),
+    )
+    .map(({ uid: _uid, teamExternalId: _teamId, ...publicRow }) => publicRow);
+}
+
 export class TournamentStore {
   constructor(filePath) {
     this.filePath = filePath;
@@ -292,6 +305,7 @@ export class TournamentStore {
         playedAt: match.playedAt,
         importedAt: match.importedAt,
         rows: rankRows(match.teams),
+        playerStats: buildMatchPlayerStats(match),
       }));
 
     return {

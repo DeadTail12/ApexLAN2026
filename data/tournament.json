@@ -4,21 +4,21 @@
   "scoringRules": {
     "killPoints": 1,
     "placement": {
-      "1": 24,
-      "2": 18,
-      "3": 14,
-      "4": 10,
-      "5": 8,
-      "6": 6,
-      "7": 6,
-      "8": 4,
-      "9": 4,
-      "10": 4,
-      "11": 2,
-      "12": 2,
-      "13": 2,
-      "14": 2,
-      "15": 2,
+      "1": 12,
+      "2": 9,
+      "3": 7,
+      "4": 5,
+      "5": 4,
+      "6": 3,
+      "7": 3,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
       "16": 0,
       "17": 0,
       "18": 0,
@@ -26,1797 +26,838 @@
       "20": 0
     }
   },
-  "updatedAt": "2026-08-07T18:26:45.553Z",
+  "updatedAt": "2026-08-08T14:27:09.775Z",
   "matches": [
     {
-      "id": "82b1feb1-2360-4663-a6da-2f18b1239c15",
-      "sourceMatchId": "4:1011116:11321646:df5a8ae8-a66a-45d8-91c5-4282a1139b4a",
-      "playedAt": "2026-07-19T16:56:54.000Z",
+      "id": "20a3bd7a-bf89-49a2-bfa4-bbc2d02657b4",
+      "sourceMatchId": "2:1013214:11410013:3ffc72f4-9b9e-4c2d-b809-61cf481a2de6",
+      "playedAt": "2026-08-08T14:00:52.000Z",
       "teams": [
         {
-          "externalTeamId": "12",
-          "teamName": "TopovyePodrostki",
-          "players": [
-            {
-              "uid": "f1c0358d9d590bee99ed79f67505401c",
-              "nickname": "черешня"
-            },
-            {
-              "uid": "50e82f3d6a50344b4b9609ab7d18e5f4",
-              "nickname": "альт герллл"
-            },
-            {
-              "uid": "0763fc0fa904af60b46eece577e6e304",
-              "nickname": "Imp_Andreyttv"
-            }
-          ],
-          "placement": 2,
-          "placementPoints": 18,
-          "killsRing12": 6,
-          "killsRing34": 1,
-          "killsRing56": 1,
-          "killPoints": 8,
-          "totalPoints": 26
-        },
-        {
-          "externalTeamId": "9",
-          "teamName": "BAD DINOS",
-          "players": [
-            {
-              "uid": "e5140427e287c5e9dbce666de40381e5",
-              "nickname": "sidgoin"
-            },
-            {
-              "uid": "651d743793d3d0c543bf5969b4385f3f",
-              "nickname": "-Hac0ri"
-            },
-            {
-              "uid": "ffb22552aa462f1a88150c2850b00f54",
-              "nickname": "ek1ta3"
-            }
-          ],
+          "externalTeamId": "15",
+          "teamName": "Bad boys",
           "placement": 13,
-          "placementPoints": 2,
-          "killsRing12": 0,
-          "killsRing34": 0,
+          "placementPoints": 1,
+          "killsRing12": 2,
+          "killsRing34": 2,
           "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 2
-        },
-        {
-          "externalTeamId": "10",
-          "teamName": "Three paddles",
-          "players": [
-            {
-              "uid": "a5aaa646dd0138a7ce87a271a5c727cc",
-              "nickname": ".nickez"
-            },
-            {
-              "uid": "800657394272384eabb6fd62efcc1f8e",
-              "nickname": "-steealEr"
-            },
-            {
-              "uid": "dcef75409595e15464080560b6067d7d",
-              "nickname": "Слизняк"
-            }
-          ],
-          "placement": 10,
-          "placementPoints": 4,
-          "killsRing12": 1,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 1,
+          "killPoints": 4,
           "totalPoints": 5
         },
         {
-          "externalTeamId": "13",
-          "teamName": "ZeroSence",
-          "players": [
-            {
-              "uid": "b14d0db8d056818878353ba29ec9a90d",
-              "nickname": "anikdude"
-            },
-            {
-              "uid": "0a979552f8e89a8d434e30e334f5cd8c",
-              "nickname": "Hisaw"
-            },
-            {
-              "uid": "f5ca830b48470ac00000834e7dcec680",
-              "nickname": "Дочь Шишки"
-            }
-          ],
-          "placement": 12,
-          "placementPoints": 2,
+          "externalTeamId": "18",
+          "teamName": "RoflanEsports",
+          "placement": 19,
+          "placementPoints": 0,
           "killsRing12": 0,
           "killsRing34": 0,
           "killsRing56": 0,
           "killPoints": 0,
-          "totalPoints": 2
-        },
-        {
-          "externalTeamId": "8",
-          "teamName": "17607",
-          "players": [
-            {
-              "uid": "7bba4b5bdd702231f9c1b455ca6bea30",
-              "nickname": "."
-            },
-            {
-              "uid": "e1418685c17d6e74b918e2f2a3b4ee24",
-              "nickname": "dkwtd"
-            },
-            {
-              "uid": "33c9465fcc2173f3d738ec5b7d205455",
-              "nickname": "talisman"
-            }
-          ],
-          "placement": 5,
-          "placementPoints": 8,
-          "killsRing12": 6,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 6,
-          "totalPoints": 14
-        },
-        {
-          "externalTeamId": "3",
-          "teamName": "Arabskiy Flip",
-          "players": [
-            {
-              "uid": "a60232220f81ed2c31c2d94bd07270d3",
-              "nickname": "Starklitor"
-            },
-            {
-              "uid": "611687e9506105534c9df262f5d53305",
-              "nickname": "Glaber666"
-            },
-            {
-              "uid": "4eb7ec8909e3864cd134486191ce2b6e",
-              "nickname": "eguridze"
-            }
-          ],
-          "placement": 1,
-          "placementPoints": 24,
-          "killsRing12": 5,
-          "killsRing34": 6,
-          "killsRing56": 4,
-          "killPoints": 15,
-          "totalPoints": 39
-        },
-        {
-          "externalTeamId": "14",
-          "teamName": "Hard **** Gamimg",
-          "players": [
-            {
-              "uid": "017e45d4a8d07ba56d1ff3110973bf1e",
-              "nickname": "Doctor Blazer"
-            },
-            {
-              "uid": "7952e0b9b860ab455b62334fc36c52fb",
-              "nickname": "Mi bombo"
-            },
-            {
-              "uid": "40cb535e9f2cbb27cd3415853e3b4bbc",
-              "nickname": "отдых"
-            }
-          ],
-          "placement": 11,
-          "placementPoints": 2,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 2
-        },
-        {
-          "externalTeamId": "4",
-          "teamName": "Golozhopiki INC",
-          "players": [
-            {
-              "uid": "909f93e4959139dbc327abb2914f5bef",
-              "nickname": "always alone"
-            },
-            {
-              "uid": "f4682107686e026b795ba4de97f162b3",
-              "nickname": "deluxx"
-            },
-            {
-              "uid": "989e9fe83f957ea4c48b100327c2a64b",
-              "nickname": "nOnKA_LOGISTICS"
-            }
-          ],
-          "placement": 8,
-          "placementPoints": 4,
-          "killsRing12": 3,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 3,
-          "totalPoints": 7
-        },
-        {
-          "externalTeamId": "11",
-          "teamName": "Crockobarabros",
-          "players": [
-            {
-              "uid": "325716a4cac3e6d0c45f339bf4c49b5d",
-              "nickname": "CapybaraBro"
-            },
-            {
-              "uid": "6cf7c24567bf4ad686747bc4466ff9d2",
-              "nickname": "Boketto"
-            }
-          ],
-          "placement": 9,
-          "placementPoints": 4,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 4
-        },
-        {
-          "externalTeamId": "2",
-          "teamName": "Zenless Zone Zero",
-          "players": [
-            {
-              "uid": "0506c0d36e16559d371157aa33b7f13b",
-              "nickname": "Necol9"
-            },
-            {
-              "uid": "43f5846ce104eef4caba0e9829a499ba",
-              "nickname": "Rud1かみ"
-            },
-            {
-              "uid": "431964f6016ef6d5da4f384df890ddea",
-              "nickname": "HMS"
-            }
-          ],
-          "placement": 4,
-          "placementPoints": 10,
-          "killsRing12": 2,
-          "killsRing34": 3,
-          "killsRing56": 0,
-          "killPoints": 5,
-          "totalPoints": 15
-        },
-        {
-          "externalTeamId": "5",
-          "teamName": "Shapka Ushanka",
-          "players": [
-            {
-              "uid": "1513a3d7b52998c9f91bf973b0f5f450",
-              "nickname": "MyWaifuIsHardecki&Ojrein"
-            },
-            {
-              "uid": "de201ce8751ad879522e89e6e6af0d21",
-              "nickname": "SW_"
-            },
-            {
-              "uid": "0237a8d0b93d497b4d81853ca7c69897",
-              "nickname": "J1CE"
-            }
-          ],
-          "placement": 7,
-          "placementPoints": 6,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 6
+          "totalPoints": 0
         },
         {
           "externalTeamId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "players": [
-            {
-              "uid": "1d569947751af14c7d0bbc539e058547",
-              "nickname": "IHateLoba"
-            },
-            {
-              "uid": "12ace018d63ed0f0b01302af18a7e77c",
-              "nickname": "Bostonxvice"
-            },
-            {
-              "uid": "50ab9488f880fd53727dd2277fd39587",
-              "nickname": "baka mi-bombo"
-            }
-          ],
-          "placement": 6,
-          "placementPoints": 6,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 6
-        },
-        {
-          "externalTeamId": "6",
-          "teamName": "Athens",
-          "players": [
-            {
-              "uid": "8fede4630b262ec6bc01e403124dfb98",
-              "nickname": "ATHENS_KeeGan29"
-            },
-            {
-              "uid": "4bed54dc49502d63de5bed61ad2088ff",
-              "nickname": "Lorux"
-            },
-            {
-              "uid": "cd81eb510141c2d4bfef47d710163ede",
-              "nickname": "ChoYing"
-            }
-          ],
-          "placement": 3,
-          "placementPoints": 14,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 1,
-          "killPoints": 1,
-          "totalPoints": 15
-        }
-      ],
-      "sourceFileName": "2026_07_19_4_1011116_11321646_df5a8ae8_a66a_45d8_91c5_4282a1139b4a.json",
-      "importedAt": "2026-08-05T10:35:02.826Z",
-      "playerStats": [
-        {
-          "uid": "651d743793d3d0c543bf5969b4385f3f",
-          "playerName": "-Hac0ri",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 303,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "50e82f3d6a50344b4b9609ab7d18e5f4",
-          "playerName": "альт герллл",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 1664,
-          "kills": 4,
-          "assists": 4,
-          "knockdowns": 4
-        },
-        {
-          "uid": "0763fc0fa904af60b46eece577e6e304",
-          "playerName": "Imp_Andreyttv",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 1437,
-          "kills": 1,
-          "assists": 2,
-          "knockdowns": 3
-        },
-        {
-          "uid": "ffb22552aa462f1a88150c2850b00f54",
-          "playerName": "ek1ta3",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 278,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "e5140427e287c5e9dbce666de40381e5",
-          "playerName": "sidgoin",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 45,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "f1c0358d9d590bee99ed79f67505401c",
-          "playerName": "черешня",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 1453,
-          "kills": 3,
-          "assists": 4,
-          "knockdowns": 4
-        },
-        {
-          "uid": "f5ca830b48470ac00000834e7dcec680",
-          "playerName": "Дочь Шишки",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 17,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "33c9465fcc2173f3d738ec5b7d205455",
-          "playerName": "talisman",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 746,
-          "kills": 1,
-          "assists": 5,
-          "knockdowns": 1
-        },
-        {
-          "uid": "0a979552f8e89a8d434e30e334f5cd8c",
-          "playerName": "Hisaw",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 193,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "b14d0db8d056818878353ba29ec9a90d",
-          "playerName": "anikdude",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 236,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "7bba4b5bdd702231f9c1b455ca6bea30",
-          "playerName": ".",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 1322,
-          "kills": 4,
-          "assists": 1,
-          "knockdowns": 6
-        },
-        {
-          "uid": "e1418685c17d6e74b918e2f2a3b4ee24",
-          "playerName": "dkwtd",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 603,
-          "kills": 1,
-          "assists": 1,
-          "knockdowns": 1
-        },
-        {
-          "uid": "7952e0b9b860ab455b62334fc36c52fb",
-          "playerName": "Mi bombo",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 0,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "611687e9506105534c9df262f5d53305",
-          "playerName": "Glaber666",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 1207,
-          "kills": 6,
-          "assists": 5,
-          "knockdowns": 6
-        },
-        {
-          "uid": "a60232220f81ed2c31c2d94bd07270d3",
-          "playerName": "Starklitor",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 1759,
-          "kills": 5,
-          "assists": 5,
-          "knockdowns": 5
-        },
-        {
-          "uid": "40cb535e9f2cbb27cd3415853e3b4bbc",
-          "playerName": "отдых",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 0,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "a5aaa646dd0138a7ce87a271a5c727cc",
-          "playerName": ".nickez",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 152,
-          "kills": 1,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "4eb7ec8909e3864cd134486191ce2b6e",
-          "playerName": "eguridze",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 1614,
-          "kills": 4,
-          "assists": 5,
-          "knockdowns": 4
-        },
-        {
-          "uid": "017e45d4a8d07ba56d1ff3110973bf1e",
-          "playerName": "Doctor Blazer",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 209,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "800657394272384eabb6fd62efcc1f8e",
-          "playerName": "-steealEr",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 423,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "909f93e4959139dbc327abb2914f5bef",
-          "playerName": "always alone",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 567,
-          "kills": 2,
-          "assists": 1,
-          "knockdowns": 2
-        },
-        {
-          "uid": "6cf7c24567bf4ad686747bc4466ff9d2",
-          "playerName": "Boketto",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 391,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "989e9fe83f957ea4c48b100327c2a64b",
-          "playerName": "nOnKA_LOGISTICS",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 755,
-          "kills": 0,
-          "assists": 2,
-          "knockdowns": 2
-        },
-        {
-          "uid": "f4682107686e026b795ba4de97f162b3",
-          "playerName": "deluxx",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 438,
-          "kills": 1,
-          "assists": 2,
-          "knockdowns": 1
-        },
-        {
-          "uid": "dcef75409595e15464080560b6067d7d",
-          "playerName": "Слизняк",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 121,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "325716a4cac3e6d0c45f339bf4c49b5d",
-          "playerName": "CapybaraBro",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 144,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "0506c0d36e16559d371157aa33b7f13b",
-          "playerName": "Necol9",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 567,
-          "kills": 3,
-          "assists": 2,
-          "knockdowns": 4
-        },
-        {
-          "uid": "1513a3d7b52998c9f91bf973b0f5f450",
-          "playerName": "MyWaifuIsHardecki&Ojrein",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 312,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "cd81eb510141c2d4bfef47d710163ede",
-          "playerName": "ChoYing",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 1024,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "12ace018d63ed0f0b01302af18a7e77c",
-          "playerName": "Bostonxvice",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 265,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "8fede4630b262ec6bc01e403124dfb98",
-          "playerName": "ATHENS_KeeGan29",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 268,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "43f5846ce104eef4caba0e9829a499ba",
-          "playerName": "Rud1かみ",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 852,
-          "kills": 2,
-          "assists": 3,
-          "knockdowns": 2
-        },
-        {
-          "uid": "4bed54dc49502d63de5bed61ad2088ff",
-          "playerName": "Lorux",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 946,
-          "kills": 1,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "50ab9488f880fd53727dd2277fd39587",
-          "playerName": "baka mi-bombo",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 215,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "0237a8d0b93d497b4d81853ca7c69897",
-          "playerName": "J1CE",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 0,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "de201ce8751ad879522e89e6e6af0d21",
-          "playerName": "SW_",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 144,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "431964f6016ef6d5da4f384df890ddea",
-          "playerName": "HMS",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 391,
-          "kills": 0,
-          "assists": 2,
-          "knockdowns": 0
-        },
-        {
-          "uid": "1d569947751af14c7d0bbc539e058547",
-          "playerName": "IHateLoba",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 132,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        }
-      ]
-    },
-    {
-      "id": "136b6078-b450-4344-bccf-b3e015030866",
-      "sourceMatchId": "4:1011116:11321646:8283ccbe-348e-4de2-93ce-d2717b8fef70",
-      "playedAt": "2026-07-19T16:02:56.000Z",
-      "teams": [
-        {
-          "externalTeamId": "2",
-          "teamName": "Zenless Zone Zero",
-          "placement": 10,
-          "placementPoints": 4,
-          "killsRing12": 2,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 2,
-          "totalPoints": 6
-        },
-        {
-          "externalTeamId": "8",
-          "teamName": "17607",
-          "placement": 12,
-          "placementPoints": 2,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 2
-        },
-        {
-          "externalTeamId": "3",
-          "teamName": "Arabskiy Flip",
-          "placement": 4,
-          "placementPoints": 10,
-          "killsRing12": 8,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 8,
-          "totalPoints": 18
-        },
-        {
-          "externalTeamId": "11",
-          "teamName": "Crockobarabros",
-          "placement": 13,
-          "placementPoints": 2,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 2
-        },
-        {
-          "externalTeamId": "13",
-          "teamName": "ZeroSence",
-          "placement": 7,
-          "placementPoints": 6,
-          "killsRing12": 3,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 3,
-          "totalPoints": 9
-        },
-        {
-          "externalTeamId": "10",
-          "teamName": "Three paddles",
-          "placement": 11,
-          "placementPoints": 2,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 2
-        },
-        {
-          "externalTeamId": "5",
-          "teamName": "Shapka Ushanka",
-          "placement": 8,
-          "placementPoints": 4,
-          "killsRing12": 2,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 2,
-          "totalPoints": 6
-        },
-        {
-          "externalTeamId": "7",
-          "teamName": "ZICHTE DRICHTE",
+          "teamName": "RKN",
           "placement": 2,
-          "placementPoints": 18,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 4,
-          "killPoints": 4,
-          "totalPoints": 22
-        },
-        {
-          "externalTeamId": "4",
-          "teamName": "Golozhopiki INC",
-          "placement": 5,
-          "placementPoints": 8,
-          "killsRing12": 3,
-          "killsRing34": 0,
-          "killsRing56": 1,
-          "killPoints": 4,
-          "totalPoints": 12
-        },
-        {
-          "externalTeamId": "12",
-          "teamName": "TopovyePodrostki",
-          "placement": 9,
-          "placementPoints": 4,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 4
-        },
-        {
-          "externalTeamId": "9",
-          "teamName": "BAD DINOS",
-          "placement": 6,
-          "placementPoints": 6,
-          "killsRing12": 0,
-          "killsRing34": 6,
-          "killsRing56": 0,
-          "killPoints": 6,
-          "totalPoints": 12
-        },
-        {
-          "externalTeamId": "6",
-          "teamName": "Athens",
-          "placement": 3,
-          "placementPoints": 14,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 4,
-          "killPoints": 4,
-          "totalPoints": 18
-        },
-        {
-          "externalTeamId": "14",
-          "teamName": "Hard **** Gamimg",
-          "placement": 1,
-          "placementPoints": 24,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 6,
-          "killPoints": 6,
-          "totalPoints": 30
-        }
-      ],
-      "playerStats": [
-        {
-          "uid": "43f5846ce104eef4caba0e9829a499ba",
-          "playerName": "Rud1かみ",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 128,
-          "kills": 0,
-          "assists": 1,
-          "knockdowns": 0
-        },
-        {
-          "uid": "7bba4b5bdd702231f9c1b455ca6bea30",
-          "playerName": ".",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 90,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "0506c0d36e16559d371157aa33b7f13b",
-          "playerName": "Necol9",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 563,
-          "kills": 2,
-          "assists": 0,
-          "knockdowns": 2
-        },
-        {
-          "uid": "431964f6016ef6d5da4f384df890ddea",
-          "playerName": "HMS",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 0,
-          "kills": 0,
-          "assists": 1,
-          "knockdowns": 0
-        },
-        {
-          "uid": "33c9465fcc2173f3d738ec5b7d205455",
-          "playerName": "talisman",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 100,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "6cf7c24567bf4ad686747bc4466ff9d2",
-          "playerName": "Boketto",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 0,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "a60232220f81ed2c31c2d94bd07270d3",
-          "playerName": "Starklitor",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 1733,
-          "kills": 4,
-          "assists": 2,
-          "knockdowns": 5
-        },
-        {
-          "uid": "325716a4cac3e6d0c45f339bf4c49b5d",
-          "playerName": "CapybaraBro",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 0,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "4eb7ec8909e3864cd134486191ce2b6e",
-          "playerName": "eguridze",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 699,
-          "kills": 2,
-          "assists": 3,
-          "knockdowns": 2
-        },
-        {
-          "uid": "611687e9506105534c9df262f5d53305",
-          "playerName": "Glaber666",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 1010,
-          "kills": 2,
-          "assists": 3,
-          "knockdowns": 2
-        },
-        {
-          "uid": "22e5a733984fad70fc017e511a4a34ec",
-          "playerName": "KAY",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 30,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "e1418685c17d6e74b918e2f2a3b4ee24",
-          "playerName": "dkwtd",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 57,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "0237a8d0b93d497b4d81853ca7c69897",
-          "playerName": "J1CE",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 724,
-          "kills": 2,
-          "assists": 0,
-          "knockdowns": 3
-        },
-        {
-          "uid": "de201ce8751ad879522e89e6e6af0d21",
-          "playerName": "SW_",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 532,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "12ace018d63ed0f0b01302af18a7e77c",
-          "playerName": "Bostonxvice",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 1414,
-          "kills": 3,
-          "assists": 1,
-          "knockdowns": 4
-        },
-        {
-          "uid": "1513a3d7b52998c9f91bf973b0f5f450",
-          "playerName": "MyWaifuIsHardecki&Ojrein",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 703,
-          "kills": 0,
-          "assists": 2,
-          "knockdowns": 1
-        },
-        {
-          "uid": "0a979552f8e89a8d434e30e334f5cd8c",
-          "playerName": "Hisaw",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 730,
-          "kills": 1,
-          "assists": 2,
-          "knockdowns": 2
-        },
-        {
-          "uid": "50ab9488f880fd53727dd2277fd39587",
-          "playerName": "baka mi-bombo",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 1288,
-          "kills": 1,
-          "assists": 2,
-          "knockdowns": 2
-        },
-        {
-          "uid": "1d569947751af14c7d0bbc539e058547",
-          "playerName": "IHateLoba",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 479,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "b14d0db8d056818878353ba29ec9a90d",
-          "playerName": "anikdude",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 482,
-          "kills": 0,
-          "assists": 2,
-          "knockdowns": 0
-        },
-        {
-          "uid": "f5ca830b48470ac00000834e7dcec680",
-          "playerName": "Дочь Шишки",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 580,
-          "kills": 2,
-          "assists": 0,
-          "knockdowns": 2
-        },
-        {
-          "uid": "800657394272384eabb6fd62efcc1f8e",
-          "playerName": "-steealEr",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 331,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "a5aaa646dd0138a7ce87a271a5c727cc",
-          "playerName": ".nickez",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 335,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "50e82f3d6a50344b4b9609ab7d18e5f4",
-          "playerName": "альт герллл",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 271,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "f4682107686e026b795ba4de97f162b3",
-          "playerName": "deluxx",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 1102,
-          "kills": 2,
-          "assists": 1,
-          "knockdowns": 3
-        },
-        {
-          "uid": "0763fc0fa904af60b46eece577e6e304",
-          "playerName": "Imp_Andreyttv",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 201,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "f1c0358d9d590bee99ed79f67505401c",
-          "playerName": "черешня",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 160,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "989e9fe83f957ea4c48b100327c2a64b",
-          "playerName": "nOnKA_LOGISTICS",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 665,
-          "kills": 1,
-          "assists": 3,
-          "knockdowns": 1
-        },
-        {
-          "uid": "909f93e4959139dbc327abb2914f5bef",
-          "playerName": "always alone",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 677,
-          "kills": 1,
-          "assists": 3,
-          "knockdowns": 1
-        },
-        {
-          "uid": "e5140427e287c5e9dbce666de40381e5",
-          "playerName": "sidgoin",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 427,
-          "kills": 3,
-          "assists": 0,
-          "knockdowns": 3
-        },
-        {
-          "uid": "651d743793d3d0c543bf5969b4385f3f",
-          "playerName": "-Hac0ri",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 1540,
-          "kills": 3,
-          "assists": 3,
-          "knockdowns": 3
-        },
-        {
-          "uid": "ffb22552aa462f1a88150c2850b00f54",
-          "playerName": "ek1ta3",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 377,
-          "kills": 0,
-          "assists": 3,
-          "knockdowns": 0
-        },
-        {
-          "uid": "7952e0b9b860ab455b62334fc36c52fb",
-          "playerName": "Mi bombo",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 800,
-          "kills": 1,
-          "assists": 3,
-          "knockdowns": 2
-        },
-        {
-          "uid": "40cb535e9f2cbb27cd3415853e3b4bbc",
-          "playerName": "отдых",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 781,
-          "kills": 1,
-          "assists": 2,
-          "knockdowns": 1
-        },
-        {
-          "uid": "017e45d4a8d07ba56d1ff3110973bf1e",
-          "playerName": "Doctor Blazer",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 1235,
-          "kills": 4,
-          "assists": 1,
-          "knockdowns": 4
-        },
-        {
-          "uid": "cd81eb510141c2d4bfef47d710163ede",
-          "playerName": "ChoYing",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 888,
-          "kills": 1,
-          "assists": 1,
-          "knockdowns": 2
-        },
-        {
-          "uid": "8fede4630b262ec6bc01e403124dfb98",
-          "playerName": "ATHENS_KeeGan29",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 706,
-          "kills": 0,
-          "assists": 1,
-          "knockdowns": 1
-        },
-        {
-          "uid": "4bed54dc49502d63de5bed61ad2088ff",
-          "playerName": "Lorux",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 1287,
-          "kills": 3,
-          "assists": 0,
-          "knockdowns": 4
-        }
-      ],
-      "sourceFileName": "2026_07_19_4_1011116_11321646_8283ccbe_348e_4de2_93ce_d2717b8fef70.json",
-      "importedAt": "2026-08-07T18:26:07.702Z"
-    },
-    {
-      "id": "e5394075-dca5-404b-826a-286a5fcf6918",
-      "sourceMatchId": "4:1011116:11321646:6aee9e96-c375-405d-815e-fb489058a99c",
-      "playedAt": "2026-07-19T16:32:09.000Z",
-      "teams": [
-        {
-          "externalTeamId": "3",
-          "teamName": "Arabskiy Flip",
-          "placement": 7,
-          "placementPoints": 6,
-          "killsRing12": 3,
-          "killsRing34": 3,
-          "killsRing56": 0,
-          "killPoints": 6,
-          "totalPoints": 12
-        },
-        {
-          "externalTeamId": "4",
-          "teamName": "Golozhopiki INC",
-          "placement": 1,
-          "placementPoints": 24,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 6,
-          "killPoints": 6,
-          "totalPoints": 30
-        },
-        {
-          "externalTeamId": "5",
-          "teamName": "Shapka Ushanka",
-          "placement": 10,
-          "placementPoints": 4,
-          "killsRing12": 3,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 3,
-          "totalPoints": 7
-        },
-        {
-          "externalTeamId": "9",
-          "teamName": "BAD DINOS",
-          "placement": 13,
-          "placementPoints": 2,
-          "killsRing12": 0,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 0,
-          "totalPoints": 2
-        },
-        {
-          "externalTeamId": "6",
-          "teamName": "Athens",
-          "placement": 9,
-          "placementPoints": 4,
+          "placementPoints": 9,
           "killsRing12": 2,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 2,
-          "totalPoints": 6
-        },
-        {
-          "externalTeamId": "12",
-          "teamName": "TopovyePodrostki",
-          "placement": 12,
-          "placementPoints": 2,
-          "killsRing12": 2,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 2,
-          "totalPoints": 4
-        },
-        {
-          "externalTeamId": "2",
-          "teamName": "Zenless Zone Zero",
-          "placement": 11,
-          "placementPoints": 2,
-          "killsRing12": 2,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 2,
-          "totalPoints": 4
-        },
-        {
-          "externalTeamId": "10",
-          "teamName": "Three paddles",
-          "placement": 6,
-          "placementPoints": 6,
-          "killsRing12": 1,
-          "killsRing34": 0,
-          "killsRing56": 0,
-          "killPoints": 1,
-          "totalPoints": 7
-        },
-        {
-          "externalTeamId": "14",
-          "teamName": "Hard **** Gamimg",
-          "placement": 2,
-          "placementPoints": 18,
-          "killsRing12": 0,
-          "killsRing34": 3,
-          "killsRing56": 5,
-          "killPoints": 8,
-          "totalPoints": 26
-        },
-        {
-          "externalTeamId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "placement": 3,
-          "placementPoints": 14,
-          "killsRing12": 1,
           "killsRing34": 2,
-          "killsRing56": 0,
-          "killPoints": 3,
+          "killsRing56": 4,
+          "killPoints": 8,
           "totalPoints": 17
         },
         {
-          "externalTeamId": "13",
-          "teamName": "ZeroSence",
-          "placement": 5,
-          "placementPoints": 8,
-          "killsRing12": 3,
-          "killsRing34": 1,
-          "killsRing56": 2,
-          "killPoints": 6,
-          "totalPoints": 14
-        },
-        {
-          "externalTeamId": "8",
-          "teamName": "17607",
-          "placement": 4,
-          "placementPoints": 10,
-          "killsRing12": 0,
-          "killsRing34": 4,
-          "killsRing56": 5,
-          "killPoints": 9,
-          "totalPoints": 19
-        },
-        {
-          "externalTeamId": "11",
-          "teamName": "Crockobarabros",
-          "placement": 8,
-          "placementPoints": 4,
+          "externalTeamId": "21",
+          "teamName": "team GANDONI",
+          "placement": 20,
+          "placementPoints": 0,
           "killsRing12": 0,
           "killsRing34": 0,
           "killsRing56": 0,
           "killPoints": 0,
+          "totalPoints": 0
+        },
+        {
+          "externalTeamId": "2",
+          "teamName": "asd",
+          "placement": 10,
+          "placementPoints": 2,
+          "killsRing12": 1,
+          "killsRing34": 0,
+          "killsRing56": 0,
+          "killPoints": 1,
+          "totalPoints": 3
+        },
+        {
+          "externalTeamId": "6",
+          "teamName": "421",
+          "placement": 9,
+          "placementPoints": 2,
+          "killsRing12": 1,
+          "killsRing34": 1,
+          "killsRing56": 0,
+          "killPoints": 2,
           "totalPoints": 4
+        },
+        {
+          "externalTeamId": "16",
+          "teamName": "FBK",
+          "placement": 17,
+          "placementPoints": 0,
+          "killsRing12": 2,
+          "killsRing34": 0,
+          "killsRing56": 0,
+          "killPoints": 2,
+          "totalPoints": 2
+        },
+        {
+          "externalTeamId": "13",
+          "teamName": "Shiza",
+          "placement": 15,
+          "placementPoints": 1,
+          "killsRing12": 1,
+          "killsRing34": 0,
+          "killsRing56": 0,
+          "killPoints": 1,
+          "totalPoints": 2
+        },
+        {
+          "externalTeamId": "9",
+          "teamName": "2094",
+          "placement": 16,
+          "placementPoints": 0,
+          "killsRing12": 1,
+          "killsRing34": 0,
+          "killsRing56": 0,
+          "killPoints": 1,
+          "totalPoints": 1
+        },
+        {
+          "externalTeamId": "10",
+          "teamName": "tag",
+          "placement": 11,
+          "placementPoints": 1,
+          "killsRing12": 1,
+          "killsRing34": 1,
+          "killsRing56": 0,
+          "killPoints": 2,
+          "totalPoints": 3
+        },
+        {
+          "externalTeamId": "4",
+          "teamName": "Glorbo Esports",
+          "placement": 8,
+          "placementPoints": 2,
+          "killsRing12": 1,
+          "killsRing34": 4,
+          "killsRing56": 0,
+          "killPoints": 5,
+          "totalPoints": 7
+        },
+        {
+          "externalTeamId": "20",
+          "teamName": "Arabskiy Flip",
+          "placement": 3,
+          "placementPoints": 7,
+          "killsRing12": 3,
+          "killsRing34": 1,
+          "killsRing56": 4,
+          "killPoints": 8,
+          "totalPoints": 15
+        },
+        {
+          "externalTeamId": "17",
+          "teamName": "25K",
+          "placement": 18,
+          "placementPoints": 0,
+          "killsRing12": 2,
+          "killsRing34": 0,
+          "killsRing56": 0,
+          "killPoints": 2,
+          "totalPoints": 2
+        },
+        {
+          "externalTeamId": "3",
+          "teamName": "team hARTLY",
+          "placement": 6,
+          "placementPoints": 3,
+          "killsRing12": 0,
+          "killsRing34": 4,
+          "killsRing56": 0,
+          "killPoints": 4,
+          "totalPoints": 7
+        },
+        {
+          "externalTeamId": "19",
+          "teamName": "SOUL",
+          "placement": 12,
+          "placementPoints": 1,
+          "killsRing12": 0,
+          "killsRing34": 0,
+          "killsRing56": 0,
+          "killPoints": 0,
+          "totalPoints": 1
+        },
+        {
+          "externalTeamId": "11",
+          "teamName": "B06Jlbl",
+          "placement": 14,
+          "placementPoints": 1,
+          "killsRing12": 0,
+          "killsRing34": 0,
+          "killsRing56": 0,
+          "killPoints": 0,
+          "totalPoints": 1
+        },
+        {
+          "externalTeamId": "8",
+          "teamName": "Qsm",
+          "placement": 7,
+          "placementPoints": 3,
+          "killsRing12": 0,
+          "killsRing34": 2,
+          "killsRing56": 1,
+          "killPoints": 3,
+          "totalPoints": 6
+        },
+        {
+          "externalTeamId": "5",
+          "teamName": "Chinazzzes",
+          "placement": 4,
+          "placementPoints": 5,
+          "killsRing12": 0,
+          "killsRing34": 4,
+          "killsRing56": 1,
+          "killPoints": 5,
+          "totalPoints": 10
+        },
+        {
+          "externalTeamId": "14",
+          "teamName": "13YOB",
+          "placement": 5,
+          "placementPoints": 4,
+          "killsRing12": 0,
+          "killsRing34": 3,
+          "killsRing56": 0,
+          "killPoints": 3,
+          "totalPoints": 7
+        },
+        {
+          "externalTeamId": "12",
+          "teamName": "SPERMAFERMA",
+          "placement": 1,
+          "placementPoints": 12,
+          "killsRing12": 0,
+          "killsRing34": 0,
+          "killsRing56": 11,
+          "killPoints": 11,
+          "totalPoints": 23
         }
       ],
       "playerStats": [
         {
-          "uid": "989e9fe83f957ea4c48b100327c2a64b",
-          "playerName": "nOnKA_LOGISTICS",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 1512,
-          "kills": 2,
-          "assists": 4,
-          "knockdowns": 3
-        },
-        {
-          "uid": "a60232220f81ed2c31c2d94bd07270d3",
-          "playerName": "Starklitor",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 1216,
-          "kills": 1,
-          "assists": 5,
+          "uid": "e768a7d625fbcba043e9a8348ff803da",
+          "playerName": "весь мир закрыт в твоих глазах",
+          "teamExternalId": "6",
+          "teamName": "421",
+          "damage": 689,
+          "kills": 0,
+          "assists": 0,
           "knockdowns": 1
         },
         {
-          "uid": "f4682107686e026b795ba4de97f162b3",
-          "playerName": "deluxx",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 1501,
-          "kills": 3,
-          "assists": 1,
-          "knockdowns": 3
-        },
-        {
-          "uid": "4eb7ec8909e3864cd134486191ce2b6e",
-          "playerName": "eguridze",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 823,
-          "kills": 2,
-          "assists": 1,
-          "knockdowns": 2
-        },
-        {
-          "uid": "43f5846ce104eef4caba0e9829a499ba",
-          "playerName": "Rud1かみ",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 693,
-          "kills": 1,
-          "assists": 1,
-          "knockdowns": 1
-        },
-        {
-          "uid": "0763fc0fa904af60b46eece577e6e304",
-          "playerName": "Imp_Andreyttv",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 306,
+          "uid": "da8e57fab32ec7f04f45580be0447405",
+          "playerName": "Fleaks0",
+          "teamExternalId": "13",
+          "teamName": "Shiza",
+          "damage": 382,
           "kills": 0,
           "assists": 0,
           "knockdowns": 0
         },
         {
-          "uid": "f1c0358d9d590bee99ed79f67505401c",
-          "playerName": "черешня",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 399,
-          "kills": 2,
-          "assists": 0,
-          "knockdowns": 2
+          "uid": "d5699b33b76ed188be1d791ab1508a3c",
+          "playerName": "imissher",
+          "teamExternalId": "6",
+          "teamName": "421",
+          "damage": 841,
+          "kills": 0,
+          "assists": 1,
+          "knockdowns": 0
         },
         {
-          "uid": "431964f6016ef6d5da4f384df890ddea",
-          "playerName": "HMS",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 329,
+          "uid": "49443c83d4cd9fa6e24d2f9931c7fbad",
+          "playerName": "YVL",
+          "teamExternalId": "17",
+          "teamName": "25K",
+          "damage": 541,
           "kills": 1,
           "assists": 1,
-          "knockdowns": 2
+          "knockdowns": 1
         },
         {
-          "uid": "651d743793d3d0c543bf5969b4385f3f",
-          "playerName": "-Hac0ri",
+          "uid": "26b65cf9f37954016d433d18a71921a4",
+          "playerName": "Vse suki v Londone mertvye",
           "teamExternalId": "9",
-          "teamName": "BAD DINOS",
+          "teamName": "2094",
+          "damage": 84,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "af9cb4c6e36cfb5f6da0186c4f9e0716",
+          "playerName": "惡魔",
+          "teamExternalId": "2",
+          "teamName": "asd",
+          "damage": 938,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "ed2ac4ed370f9146b1caa9c8c7b0aeac",
+          "playerName": "hikari光",
+          "teamExternalId": "11",
+          "teamName": "B06Jlbl",
+          "damage": 528,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "aeb694743fa474eb281404fab0f6a510",
+          "playerName": "Loster",
+          "teamExternalId": "19",
+          "teamName": "SOUL",
           "damage": 0,
           "kills": 0,
           "assists": 0,
           "knockdowns": 0
         },
         {
-          "uid": "de201ce8751ad879522e89e6e6af0d21",
-          "playerName": "SW_",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 395,
-          "kills": 1,
-          "assists": 2,
-          "knockdowns": 1
-        },
-        {
-          "uid": "909f93e4959139dbc327abb2914f5bef",
-          "playerName": "always alone",
-          "teamExternalId": "4",
-          "teamName": "Golozhopiki INC",
-          "damage": 1385,
-          "kills": 1,
-          "assists": 4,
-          "knockdowns": 2
-        },
-        {
-          "uid": "611687e9506105534c9df262f5d53305",
-          "playerName": "Glaber666",
-          "teamExternalId": "3",
-          "teamName": "Arabskiy Flip",
-          "damage": 650,
-          "kills": 3,
-          "assists": 1,
-          "knockdowns": 4
-        },
-        {
-          "uid": "1513a3d7b52998c9f91bf973b0f5f450",
-          "playerName": "MyWaifuIsHardecki&Ojrein",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 252,
-          "kills": 2,
-          "assists": 1,
-          "knockdowns": 2
-        },
-        {
-          "uid": "ffb22552aa462f1a88150c2850b00f54",
-          "playerName": "ek1ta3",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 90,
+          "uid": "894e52d71bc06a282a300a7789fa8b2e",
+          "playerName": "RE_Trazeeer",
+          "teamExternalId": "18",
+          "teamName": "RoflanEsports",
+          "damage": 32,
           "kills": 0,
           "assists": 0,
           "knockdowns": 0
         },
         {
-          "uid": "0237a8d0b93d497b4d81853ca7c69897",
-          "playerName": "J1CE",
-          "teamExternalId": "5",
-          "teamName": "Shapka Ushanka",
-          "damage": 144,
-          "kills": 0,
-          "assists": 3,
-          "knockdowns": 0
-        },
-        {
-          "uid": "e5140427e287c5e9dbce666de40381e5",
-          "playerName": "sidgoin",
-          "teamExternalId": "9",
-          "teamName": "BAD DINOS",
-          "damage": 244,
+          "uid": "3c939d63b5bdd2096b340329eed51f98",
+          "playerName": "S_K",
+          "teamExternalId": "19",
+          "teamName": "SOUL",
+          "damage": 460,
           "kills": 0,
           "assists": 0,
           "knockdowns": 1
         },
         {
-          "uid": "800657394272384eabb6fd62efcc1f8e",
-          "playerName": "-steealEr",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 757,
-          "kills": 1,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "7bba4b5bdd702231f9c1b455ca6bea30",
-          "playerName": ".",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 1239,
-          "kills": 3,
-          "assists": 5,
-          "knockdowns": 3
-        },
-        {
-          "uid": "e1418685c17d6e74b918e2f2a3b4ee24",
-          "playerName": "dkwtd",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 1412,
-          "kills": 4,
-          "assists": 2,
-          "knockdowns": 4
-        },
-        {
-          "uid": "a5aaa646dd0138a7ce87a271a5c727cc",
-          "playerName": ".nickez",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 658,
-          "kills": 0,
-          "assists": 1,
-          "knockdowns": 0
-        },
-        {
-          "uid": "dcef75409595e15464080560b6067d7d",
-          "playerName": "Слизняк",
-          "teamExternalId": "10",
-          "teamName": "Three paddles",
-          "damage": 527,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "33c9465fcc2173f3d738ec5b7d205455",
-          "playerName": "talisman",
-          "teamExternalId": "8",
-          "teamName": "17607",
-          "damage": 695,
-          "kills": 2,
-          "assists": 3,
-          "knockdowns": 2
-        },
-        {
-          "uid": "50e82f3d6a50344b4b9609ab7d18e5f4",
-          "playerName": "альт герллл",
-          "teamExternalId": "12",
-          "teamName": "TopovyePodrostki",
-          "damage": 175,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 1
-        },
-        {
-          "uid": "0506c0d36e16559d371157aa33b7f13b",
-          "playerName": "Necol9",
-          "teamExternalId": "2",
-          "teamName": "Zenless Zone Zero",
-          "damage": 303,
-          "kills": 0,
-          "assists": 1,
-          "knockdowns": 1
-        },
-        {
-          "uid": "7952e0b9b860ab455b62334fc36c52fb",
-          "playerName": "Mi bombo",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 623,
-          "kills": 1,
-          "assists": 1,
-          "knockdowns": 1
-        },
-        {
-          "uid": "40cb535e9f2cbb27cd3415853e3b4bbc",
-          "playerName": "отдых",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 911,
-          "kills": 2,
-          "assists": 1,
-          "knockdowns": 2
-        },
-        {
-          "uid": "017e45d4a8d07ba56d1ff3110973bf1e",
-          "playerName": "Doctor Blazer",
-          "teamExternalId": "14",
-          "teamName": "Hard **** Gamimg",
-          "damage": 1575,
-          "kills": 2,
-          "assists": 3,
-          "knockdowns": 2
-        },
-        {
-          "uid": "22e5a733984fad70fc017e511a4a34ec",
-          "playerName": "KAY",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 185,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "4bed54dc49502d63de5bed61ad2088ff",
-          "playerName": "Lorux",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 839,
-          "kills": 2,
-          "assists": 0,
-          "knockdowns": 2
-        },
-        {
-          "uid": "8fede4630b262ec6bc01e403124dfb98",
-          "playerName": "ATHENS_KeeGan29",
-          "teamExternalId": "6",
-          "teamName": "Athens",
-          "damage": 200,
-          "kills": 0,
-          "assists": 1,
-          "knockdowns": 0
-        },
-        {
-          "uid": "325716a4cac3e6d0c45f339bf4c49b5d",
-          "playerName": "CapybaraBro",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 145,
-          "kills": 0,
-          "assists": 0,
-          "knockdowns": 0
-        },
-        {
-          "uid": "6cf7c24567bf4ad686747bc4466ff9d2",
-          "playerName": "Boketto",
-          "teamExternalId": "11",
-          "teamName": "Crockobarabros",
-          "damage": 44,
+          "uid": "0df2aa3340dee8eaba9d749b3b73c88e",
+          "playerName": "RE_BeB4ik",
+          "teamExternalId": "18",
+          "teamName": "RoflanEsports",
+          "damage": 21,
           "kills": 0,
           "assists": 0,
           "knockdowns": 0
         },
         {
           "uid": "f5ca830b48470ac00000834e7dcec680",
-          "playerName": "Дочь Шишки",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 848,
-          "kills": 1,
-          "assists": 1,
-          "knockdowns": 2
-        },
-        {
-          "uid": "1d569947751af14c7d0bbc539e058547",
-          "playerName": "IHateLoba",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 330,
-          "kills": 1,
-          "assists": 1,
-          "knockdowns": 1
-        },
-        {
-          "uid": "12ace018d63ed0f0b01302af18a7e77c",
-          "playerName": "Bostonxvice",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 651,
-          "kills": 1,
-          "assists": 2,
-          "knockdowns": 1
-        },
-        {
-          "uid": "0a979552f8e89a8d434e30e334f5cd8c",
-          "playerName": "Hisaw",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 520,
+          "playerName": "Satomii9",
+          "teamExternalId": "15",
+          "teamName": "Bad boys",
+          "damage": 647,
           "kills": 0,
-          "assists": 3,
+          "assists": 2,
           "knockdowns": 0
         },
         {
-          "uid": "b14d0db8d056818878353ba29ec9a90d",
-          "playerName": "anikdude",
-          "teamExternalId": "13",
-          "teamName": "ZeroSence",
-          "damage": 869,
-          "kills": 3,
+          "uid": "4024f2e597466a82406367f6bd811754",
+          "playerName": "Umm",
+          "teamExternalId": "15",
+          "teamName": "Bad boys",
+          "damage": 1221,
+          "kills": 2,
           "assists": 0,
           "knockdowns": 4
         },
         {
-          "uid": "50ab9488f880fd53727dd2277fd39587",
-          "playerName": "baka mi-bombo",
-          "teamExternalId": "7",
-          "teamName": "ZICHTE DRICHTE",
-          "damage": 1305,
+          "uid": "b7ec7c6076b17ec849a2b64e9a4d3a4c",
+          "playerName": "gadvlezz",
+          "teamExternalId": "13",
+          "teamName": "Shiza",
+          "damage": 483,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "3526882616fa312c39c9920f74822d80",
+          "playerName": "teky4ka",
+          "teamExternalId": "16",
+          "teamName": "FBK",
+          "damage": 194,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "07e761650826a1b147ab973435f4e73f",
+          "playerName": "4faithy",
+          "teamExternalId": "15",
+          "teamName": "Bad boys",
+          "damage": 1044,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "b419cb7a7279de71a98d771689c7b13a",
+          "playerName": "-xExit",
+          "teamExternalId": "13",
+          "teamName": "Shiza",
+          "damage": 486,
+          "kills": 0,
+          "assists": 1,
+          "knockdowns": 1
+        },
+        {
+          "uid": "1c4dc74322860264019a163ac07175e1",
+          "playerName": "GLEB",
+          "teamExternalId": "5",
+          "teamName": "Chinazzzes",
+          "damage": 1446,
           "kills": 1,
           "assists": 2,
+          "knockdowns": 1
+        },
+        {
+          "uid": "68468fcb6451ed8ef58f6c8ed54290ea",
+          "playerName": "Flayerzzzzz",
+          "teamExternalId": "5",
+          "teamName": "Chinazzzes",
+          "damage": 1085,
+          "kills": 1,
+          "assists": 4,
+          "knockdowns": 1
+        },
+        {
+          "uid": "d4d3e98eb99306edbff07096cee09e2c",
+          "playerName": "67tokken",
+          "teamExternalId": "7",
+          "teamName": "RKN",
+          "damage": 1969,
+          "kills": 6,
+          "assists": 0,
+          "knockdowns": 6
+        },
+        {
+          "uid": "c99cc9d1a90021486fd9a5ca1b60537b",
+          "playerName": "Delqure",
+          "teamExternalId": "21",
+          "teamName": "team GANDONI",
+          "damage": 279,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 0
+        },
+        {
+          "uid": "0bda24c0b23d32e423805edb542f48f4",
+          "playerName": "шумка про",
+          "teamExternalId": "16",
+          "teamName": "FBK",
+          "damage": 493,
+          "kills": 0,
+          "assists": 1,
+          "knockdowns": 0
+        },
+        {
+          "uid": "83e7ff2027c13ef1f62e5bd3be1070c2",
+          "playerName": "kirazzz",
+          "teamExternalId": "5",
+          "teamName": "Chinazzzes",
+          "damage": 1242,
+          "kills": 3,
+          "assists": 0,
           "knockdowns": 3
         },
         {
-          "uid": "cd81eb510141c2d4bfef47d710163ede",
-          "playerName": "ChoYing",
+          "uid": "c3215870a271cfa9c49b464a57b06e44",
+          "playerName": "자살 폭탄 테러범",
+          "teamExternalId": "11",
+          "teamName": "B06Jlbl",
+          "damage": 179,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 0
+        },
+        {
+          "uid": "882b3b69c39f32abe911c6fae3396c41",
+          "playerName": "rosh",
+          "teamExternalId": "21",
+          "teamName": "team GANDONI",
+          "damage": 130,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 0
+        },
+        {
+          "uid": "facadbdb7bc3e5cbb83059bab9a0894f",
+          "playerName": "хочу прислуживать тянли",
+          "teamExternalId": "16",
+          "teamName": "FBK",
+          "damage": 217,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "bc9b3a8e9a3d309f9edea5e02a17cc34",
+          "playerName": "Rxgve",
+          "teamExternalId": "7",
+          "teamName": "RKN",
+          "damage": 1406,
+          "kills": 1,
+          "assists": 5,
+          "knockdowns": 2
+        },
+        {
+          "uid": "bec4c07b5cd1a26ecfceca41cf48e7f0",
+          "playerName": "GANDON 9uamolly",
+          "teamExternalId": "21",
+          "teamName": "team GANDONI",
+          "damage": 45,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 0
+        },
+        {
+          "uid": "f5b9b76490746bb45b7a87e039e61303",
+          "playerName": "Nord1x",
+          "teamExternalId": "7",
+          "teamName": "RKN",
+          "damage": 793,
+          "kills": 1,
+          "assists": 7,
+          "knockdowns": 1
+        },
+        {
+          "uid": "43f5846ce104eef4caba0e9829a499ba",
+          "playerName": "Rud1かみ",
+          "teamExternalId": "3",
+          "teamName": "team hARTLY",
+          "damage": 996,
+          "kills": 3,
+          "assists": 0,
+          "knockdowns": 5
+        },
+        {
+          "uid": "2a1724309a8083f9879706bb49def5ea",
+          "playerName": "tryhardpls",
+          "teamExternalId": "10",
+          "teamName": "tag",
+          "damage": 550,
+          "kills": 0,
+          "assists": 2,
+          "knockdowns": 1
+        },
+        {
+          "uid": "4aad69f3bcc5578cf9bcd799413afd1b",
+          "playerName": "lehagd",
+          "teamExternalId": "12",
+          "teamName": "SPERMAFERMA",
+          "damage": 2485,
+          "kills": 5,
+          "assists": 3,
+          "knockdowns": 7
+        },
+        {
+          "uid": "7f14c0f710b4e4d60f2530dc484fb3f2",
+          "playerName": "lelyasq",
+          "teamExternalId": "12",
+          "teamName": "SPERMAFERMA",
+          "damage": 2042,
+          "kills": 5,
+          "assists": 4,
+          "knockdowns": 6
+        },
+        {
+          "uid": "bce0798c16023a5aadd32fbb57bc804e",
+          "playerName": "Ollfrage",
+          "teamExternalId": "19",
+          "teamName": "SOUL",
+          "damage": 49,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 0
+        },
+        {
+          "uid": "4c02f65c3914fd3908b8080166d7017b",
+          "playerName": "hARTLY",
+          "teamExternalId": "3",
+          "teamName": "team hARTLY",
+          "damage": 389,
+          "kills": 0,
+          "assists": 2,
+          "knockdowns": 0
+        },
+        {
+          "uid": "1c4ddc9f81cd6c936eeb8328c742052f",
+          "playerName": "animeplayer",
+          "teamExternalId": "10",
+          "teamName": "tag",
+          "damage": 788,
+          "kills": 1,
+          "assists": 1,
+          "knockdowns": 3
+        },
+        {
+          "uid": "8b77e04d29ac9f26d530372b358ce11d",
+          "playerName": "mohapix",
+          "teamExternalId": "8",
+          "teamName": "Qsm",
+          "damage": 748,
+          "kills": 1,
+          "assists": 2,
+          "knockdowns": 1
+        },
+        {
+          "uid": "0ffa11e04213212086e30e5462c5bc30",
+          "playerName": "d0ubl3w",
+          "teamExternalId": "2",
+          "teamName": "asd",
+          "damage": 175,
+          "kills": 0,
+          "assists": 1,
+          "knockdowns": 0
+        },
+        {
+          "uid": "40b9d8b8e1319a7ac2bd2f3921e15377",
+          "playerName": "Waveya",
           "teamExternalId": "6",
-          "teamName": "Athens",
+          "teamName": "421",
+          "damage": 579,
+          "kills": 2,
+          "assists": 0,
+          "knockdowns": 2
+        },
+        {
+          "uid": "ea9c41177879206a82bd6d2fba77fd34",
+          "playerName": "Getrush",
+          "teamExternalId": "10",
+          "teamName": "tag",
+          "damage": 338,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "ae85b2e38a6826a60392b6280329c5cf",
+          "playerName": "zalupizzi",
+          "teamExternalId": "12",
+          "teamName": "SPERMAFERMA",
+          "damage": 1098,
+          "kills": 1,
+          "assists": 6,
+          "knockdowns": 1
+        },
+        {
+          "uid": "431964f6016ef6d5da4f384df890ddea",
+          "playerName": "xSful",
+          "teamExternalId": "8",
+          "teamName": "Qsm",
+          "damage": 542,
+          "kills": 2,
+          "assists": 1,
+          "knockdowns": 2
+        },
+        {
+          "uid": "377c60f89a0bbb0835cea19b15e4dd72",
+          "playerName": "Lymriee",
+          "teamExternalId": "11",
+          "teamName": "B06Jlbl",
+          "damage": 362,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 0
+        },
+        {
+          "uid": "afa99e6268f558106f4460274101e186",
+          "playerName": "cleaveee",
+          "teamExternalId": "2",
+          "teamName": "asd",
+          "damage": 48,
+          "kills": 0,
+          "assists": 1,
+          "knockdowns": 0
+        },
+        {
+          "uid": "2093ad810cee12f30f1a05761bbb21b6",
+          "playerName": "nonchalant",
+          "teamExternalId": "4",
+          "teamName": "Glorbo Esports",
+          "damage": 329,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "0c4094bbbcb50189369f81dc57ae52e2",
+          "playerName": "sNt",
+          "teamExternalId": "4",
+          "teamName": "Glorbo Esports",
+          "damage": 792,
+          "kills": 2,
+          "assists": 1,
+          "knockdowns": 3
+        },
+        {
+          "uid": "e6611788508921af1405a6b2b6ff2d01",
+          "playerName": "aronqgg",
+          "teamExternalId": "3",
+          "teamName": "team hARTLY",
+          "damage": 902,
+          "kills": 1,
+          "assists": 2,
+          "knockdowns": 1
+        },
+        {
+          "uid": "4dcc3f8d72c4de91fc6f591875c66f71",
+          "playerName": "nameisnotexist",
+          "teamExternalId": "4",
+          "teamName": "Glorbo Esports",
+          "damage": 1121,
+          "kills": 2,
+          "assists": 2,
+          "knockdowns": 2
+        },
+        {
+          "uid": "41d351986091c75363f3407900e59440",
+          "playerName": "ssawee_",
+          "teamExternalId": "17",
+          "teamName": "25K",
+          "damage": 121,
+          "kills": 0,
+          "assists": 1,
+          "knockdowns": 0
+        },
+        {
+          "uid": "4a14ce4aa438f02e767447b38d1f9a2b",
+          "playerName": "RE_kamSKY",
+          "teamExternalId": "18",
+          "teamName": "RoflanEsports",
           "damage": 0,
           "kills": 0,
           "assists": 0,
           "knockdowns": 0
+        },
+        {
+          "uid": "aa1499ace3e6150fbcb50656cf624bb4",
+          "playerName": "サヨニー",
+          "teamExternalId": "9",
+          "teamName": "2094",
+          "damage": 132,
+          "kills": 0,
+          "assists": 1,
+          "knockdowns": 0
+        },
+        {
+          "uid": "72431dc6a44db83594e5b1d1b8ad693a",
+          "playerName": "diauf",
+          "teamExternalId": "9",
+          "teamName": "2094",
+          "damage": 124,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 0
+        },
+        {
+          "uid": "a3b74ef4b9a72d92c1f2078524631994",
+          "playerName": "тwelve",
+          "teamExternalId": "17",
+          "teamName": "25K",
+          "damage": 124,
+          "kills": 1,
+          "assists": 0,
+          "knockdowns": 1
+        },
+        {
+          "uid": "59302d26b77ba4ff1a48e714369912ef",
+          "playerName": "Vindemaitrixxx",
+          "teamExternalId": "14",
+          "teamName": "13YOB",
+          "damage": 707,
+          "kills": 0,
+          "assists": 0,
+          "knockdowns": 2
+        },
+        {
+          "uid": "baa0ab39a279cf21d115274e1b242ce5",
+          "playerName": "hxrdxr",
+          "teamExternalId": "14",
+          "teamName": "13YOB",
+          "damage": 813,
+          "kills": 2,
+          "assists": 1,
+          "knockdowns": 3
+        },
+        {
+          "uid": "587d51b355656796e4863361b6773b46",
+          "playerName": "Burr <3 D",
+          "teamExternalId": "14",
+          "teamName": "13YOB",
+          "damage": 925,
+          "kills": 1,
+          "assists": 2,
+          "knockdowns": 2
+        },
+        {
+          "uid": "a60232220f81ed2c31c2d94bd07270d3",
+          "playerName": "Starklitor",
+          "teamExternalId": "20",
+          "teamName": "Arabskiy Flip",
+          "damage": 1919,
+          "kills": 3,
+          "assists": 4,
+          "knockdowns": 3
+        },
+        {
+          "uid": "611687e9506105534c9df262f5d53305",
+          "playerName": "Glaber666",
+          "teamExternalId": "20",
+          "teamName": "Arabskiy Flip",
+          "damage": 668,
+          "kills": 2,
+          "assists": 2,
+          "knockdowns": 2
+        },
+        {
+          "uid": "4eb7ec8909e3864cd134486191ce2b6e",
+          "playerName": "eguridze",
+          "teamExternalId": "20",
+          "teamName": "Arabskiy Flip",
+          "damage": 1175,
+          "kills": 3,
+          "assists": 1,
+          "knockdowns": 4
+        },
+        {
+          "uid": "4766249d786ecc3722a89379dfac2d14",
+          "playerName": "Faintt",
+          "teamExternalId": "8",
+          "teamName": "Qsm",
+          "damage": 1133,
+          "kills": 0,
+          "assists": 3,
+          "knockdowns": 1
         }
       ],
-      "sourceFileName": "2026_07_19_4_1011116_11321646_6aee9e96_c375_405d_815e_fb489058a99c.json",
-      "importedAt": "2026-08-07T18:26:32.742Z"
+      "sourceFileName": "2026-08-08_2_1013214_11410013_3ffc72f4-9b9e-4c2d-b809-61cf481a2de6.json",
+      "importedAt": "2026-08-08T14:27:09.775Z"
     }
   ]
 }
